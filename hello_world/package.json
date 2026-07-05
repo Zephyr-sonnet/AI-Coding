@@ -1,0 +1,9 @@
+{
+  "name": "hello-world",
+  "version": "1.0.0",
+  "description": "Hello AI Coding frontend page",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
